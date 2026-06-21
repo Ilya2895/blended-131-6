@@ -9,4 +9,5 @@
   "bracketSameLine": false,
   "arrowParens": "always",
   "proseWrap": "always"
+  
 }
