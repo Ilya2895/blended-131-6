@@ -3,22 +3,114 @@
 .container {
 }
 .hero-box {
+  display: flex;
+  border-radius: 30px;
+  width: 1080px;
+  background-color: #1d1d1d;
+  padding: 80px 50px 0px 50px;
+}
+.hero-wrapper {
 }
 .hero-title {
+  width: 563px;
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  margin-bottom: 20px;
+}
+.span-title {
+  font-style: italic;
+  font-weight: 400;
+  color: #bea69e;
 }
 .hero-title-descrip {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.02em;
+  width: 418px;
+  margin-bottom: 136px;
 }
 .hero-photo {
+  margin-left: auto;
 }
-.hero-students {
+
+.hero-students-box {
+  display: flex;
+  align-items: center;
+  width: 388px;
+  /* gap: 12px; */
+}
+/*--------------------- Students-list-images --------------------- */
+.hero-students-list {
+  display: flex;
+  margin-right: 12px;
 }
 .hero-students-item {
+  margin-left: -13px;
+}
+.hero-students-item:first-child {
+  margin-left: 0;
 }
 .hero-students-img {
 }
-.hero-students-link {
+.hero-students-item:nth-child(3) {
+  z-index: 1;
 }
+.hero-students-item:nth-child(2) {
+  z-index: 2;
+}
+.hero-students-item:nth-child(1) {
+  z-index: 3;
+}
+
+/*--------------------- Students-Link --------------------- */
+.hero-students-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 82px;
+  margin-right: 40px;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+
+.hero-students-link svg {
+  width: 18px;
+  height: 9px;
+}
+
+/*--------------------- Students-Reviews-icon --------------------- */
+.hero-reviews-box {
+}
+.hero-reviews-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #be9e9e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.hero-reviews-icon svg {
+  width: 20px;
+  height: 20px;
+}
+/*--------------------- Students-Reviews-title --------------------- */
 .hero-reviews-title {
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 8px;
 }
 .hero-reviews-count {
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+  color: var(--white);
 }
