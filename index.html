@@ -3,6 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
     <title>Focus Frame</title>
   </head>
   <body>
@@ -28,43 +42,58 @@
     </header>
 
     <main>
-      <section>
-        <h1>Discover the magic of photography in our school</h1>
-        <p>
-          Our photography school offers an unforgettable journey, where you can
-          learn the basics of composition, master technical skills, translate
-          your unique ideas.
-        </p>
-        <img
-          src="./images/hero-photo.webp"
-          alt="A man wearing glasses stands holding a camera in his right hand."
-          width="397"
-          height="520"
-        />
-        <ul>
-          <li>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-box">
+            <h1 class="hero-title">
+              Discover the magic of photography in our school
+            </h1>
+            <p class="hero-title-descrip">
+              Our photography school offers an unforgettable journey, where you
+              can learn the basics of composition, master technical skills,
+              translate your unique ideas.
+            </p>
             <img
-              src="./images/girl-1.png"
-              alt="girl-1"
-              width="54"
-              height="54"
+              class="hero-photo"
+              src="./images/hero-photo.webp"
+              alt="A man wearing glasses stands holding a camera in his right hand."
+              width="397"
+              height="520"
             />
-          </li>
-          <li>
-            <img src="./images/boy-2.png" alt="boy-2" width="54" height="54" />
-          </li>
-          <li>
-            <img
-              src="./images/girl-3.png"
-              alt="girl-3"
-              width="54"
-              height="54"
-            />
-          </li>
-        </ul>
-        <a href="">Our happy students</a>
-        <p>Reviews</p>
-        <p>+1500</p>
+            <ul class="hero-students">
+              <li class="hero-students-item">
+                <img
+                  class="hero-students-img"
+                  src="./images/girl-1.png"
+                  alt="girl-1"
+                  width="54"
+                  height="54"
+                />
+              </li>
+              <li class="hero-students-item">
+                <img
+                  class="hero-students-img"
+                  src="./images/boy-2.png"
+                  alt="boy-2"
+                  width="54"
+                  height="54"
+                />
+              </li>
+              <li class="hero-students-item">
+                <img
+                  class="hero-students-img"
+                  src="./images/girl-3.png"
+                  alt="girl-3"
+                  width="54"
+                  height="54"
+                />
+              </li>
+            </ul>
+            <a href="" class="hero-students-link">Our happy students</a>
+            <p class="hero-reviews-title">Reviews</p>
+            <p class="hero-reviews-count">+1500</p>
+          </div>
+        </div>
       </section>
 
       <section>
